@@ -1,0 +1,25 @@
+# Build folders
+build/
+out/
+bin/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+
+# vcpkg artifacts
+vcpkg_installed/
+
+# Binaries
+*.exe
+*.lib
+*.dll
+*.pdb
